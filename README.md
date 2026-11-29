@@ -31,3 +31,4 @@ Desarrollar una lotería interactiva mediante tarjetas RFID para fortalecer el a
 - Hardware RFID
 - Redes
 - Documentación
+- PROYECTO%20INTEGRADOR%20COMPLETO%20503.pdf)
